@@ -33,9 +33,9 @@ MIT 文档/前端范围的确认不扩展为 Apache-2.0 授权。
 | xbv                   | [Smile-Forever](https://github.com/Smile-Forever)；本人声明及历史 PR 对应        | MIT 文档/前端范围已确认                 | 截止提交前、MIT 补充评论所列范围内的历史原创贡献；无例外 | [确认评论](https://github.com/hylexus/jt-framework/issues/102#issuecomment-6073912147) | 2026-10-09 |
 | zhangxiaobing0926     | [Smile-Forever](https://github.com/Smile-Forever)；本人明确声明对应              | MIT 文档/前端范围已确认                 | 截止提交前、MIT 补充评论所列范围内的历史原创贡献；无例外 | [确认评论](https://github.com/hylexus/jt-framework/issues/102#issuecomment-6082232850) | 2026-10-09 |
 
-全部相关提交见 [全仓库历史作者核对](license-history-contributors.md)，
+全部相关提交见 [全仓库历史作者核对](contributor-history.md)，
 包括 core/808 的相关提交和历史路径；当前发布范围见
-[许可发行清单](license-release-checklist.md)。Git 归属和提交线索不替代本人授权。
+[许可发行清单](release-checklist.md)。Git 归属和提交线索不替代本人授权。
 
 维护者 `hylexus` 的原创贡献适用范围见[项目许可说明](../README.md#license--许可证)。
 `dependabot[bot]` 和 `NPM Mirror Bot` 的自动更新记录已纳入历史核对，
@@ -111,7 +111,7 @@ MIT 文档/前端范围的确认不扩展为 Apache-2.0 授权。
 ```
 
 本地截止历史中的 `dujunliang` 共 5 次提交，涉及 core/808 的 Java 8
-适配、构建配置及相关回退，完整链接见[历史作者索引](license-history-contributors.md)。
+适配、构建配置及相关回退，完整链接见[历史作者索引](contributor-history.md)。
 授权范围按其“全部历史原创贡献”的回复登记，不限于 Issue 表中的
 代表性提交；不扩展为 MIT 授权，也不重新授权其中的第三方内容。
 
@@ -137,7 +137,7 @@ MIT 文档/前端范围的确认不扩展为 Apache-2.0 授权。
 ```
 
 本地截止历史中的两个作者名各有 1 次提交，分别涉及 808 终端参数查询／
-解析及编码空值异常提示，完整链接见[历史作者索引](license-history-contributors.md)。
+解析及编码空值异常提示，完整链接见[历史作者索引](contributor-history.md)。
 授权范围按其“全部历史原创贡献”的回复登记，保留两行作者记录；不扩展
 为 MIT 授权，也不重新授权其中的第三方内容。
 

@@ -12,7 +12,7 @@ GPL 来源及其他历史权利事项的说明；现有材料尚未明确它与�
 本项目依据上游 LGPL 声明准备源码和重建／替换材料，不将这些准备视为
 FFT 许可问题已解决。原文见 [UPSTREAM-NOTICES.txt](../licenses/jump3r/UPSTREAM-NOTICES.txt)，
 构建和替换操作见 [jump3r 使用材料](../licenses/jump3r/README.md)，
-应用交付方式见[许可维护](license-maintenance.md#后端)。
+应用交付方式见[许可维护](third-party-maintenance.md#后端)。
 
 ## 历史差异的固定依据
 
@@ -64,6 +64,6 @@ Debian 对其他版本的分类也不直接作为 jump3r 1.0.5 的许可结论�
 ## 维护与复核
 
 收到新的许可依据、相反许可信息或权利主张，以及版本、使用或分发方式
-变化时，复核受影响范围。日常操作见[许可维护](license-maintenance.md)；
-历史贡献确认和正式发行范围分别见[授权记录](license-consents.md)与
-[发行清单](license-release-checklist.md)。
+变化时，复核受影响范围。日常操作见[许可维护](third-party-maintenance.md)；
+历史贡献确认和正式发行范围分别见[授权记录](contributor-consents.md)与
+[发行清单](release-checklist.md)。

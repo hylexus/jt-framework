@@ -16,7 +16,7 @@ icon: branch
   已发布的 Maven 构件和 Git 标签保持不变。
 - 第三方依赖、复制/改编的源码和前端资源保留各自许可及原作者声明。
   维护者有权授权的原创文档、文档站点代码和示例前端采用 MIT，Dashboard UI 保留 MIT；其他历史贡献按实际授权范围处理。
-  文档与前端历史贡献的 MIT 授权范围见仓库的 `docs/license-consents.md`。
+  文档与前端历史贡献的 MIT 授权范围见仓库的 `docs/contributor-consents.md`。
   docs 中的 Java 示例和本项目自行绘制的 JT 标识及其衍生图形采用 Apache-2.0。
   Symphonia 改编的 IMA ADPCM 文件保留 MPL-2.0，
   Checkstyle 改编配置保留 LGPL-2.1-or-later。
@@ -35,7 +35,7 @@ icon: branch
   具体适用关系，相关原始声明予以保留。本项目已依据上游 LGPL 声明准备
   许可、源码及重建／替换材料。普通库不再附带该外部库源码；实际捆绑
   该库的应用另行交付匹配源码及配套材料，发行前仍应确认精确版本的许可依据。
-  分发步骤及未决事项见仓库中的 `docs/license-1078-review.md`。
+  分发步骤及未决事项见仓库中的 `docs/jump3r-review.md`。
 - Dashboard 和文档站点在各自已有的 `public/NOTICE.txt` 中集中保留第三方
   署名和适用条款，构建时原样复制；移除自定义许可生成和检查逻辑，
   不维护逐包版本清单、逐文件哈希或构建哈希。既有详细调查从 Git 历史追溯。

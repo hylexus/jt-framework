@@ -28,7 +28,7 @@ cp LICENSE dist/LICENSE.txt
 `public/NOTICE.txt`，保留上游源码头和适用条款。仅版本变化且声明不变的，
 不需要修改许可材料；不维护额外的版本清单、哈希或许可构建门禁。
 
-操作和产物检查见 [许可维护](../../docs/license-maintenance.md)。
+操作和产物检查见 [许可维护](../../docs/third-party-maintenance.md)。
 
 > A starter kit for Element Plus with Vite
 

@@ -28,31 +28,31 @@ file- or directory-specific license takes precedence.
 修改第三方文件时，继续遵守其原许可，保留版权、来源和修改说明。
 引入或改编第三方源码时，请注明来源和版本／提交，附带适用许可，
 并在相应的声明文件中按组件记录来源。后端使用根 [NOTICE](NOTICE)，
-前端声明的位置见[许可维护](docs/license-maintenance.md#dashboard-与文档站点)。
+前端声明的位置见[许可维护](docs/third-party-maintenance.md#dashboard-与文档站点)。
 
 Keep third-party files under their original licenses and preserve copyright,
 source attribution and modification notices. When copying or adapting third-party
 source, identify the source and version or commit, include the applicable license,
 and record the attribution in the relevant notice. For backend code use the root
-[NOTICE](NOTICE). For frontend notices see [license maintenance](docs/license-maintenance.md#dashboard-与文档站点).
+[NOTICE](NOTICE). For frontend notices see [license maintenance](docs/third-party-maintenance.md#dashboard-与文档站点).
 
 历史贡献授权仍在确认；其适用范围以原有许可和权利人的明确确认为准。
 上述约定仅适用于本次新提交的贡献，不代替历史贡献的授权确认。
-当前范围与发行安排见[许可发行清单](docs/license-release-checklist.md)。
+当前范围与发行安排见[许可发行清单](docs/release-checklist.md)。
 
 Historical contribution permissions are still being confirmed; existing licenses
 and the rights holders' express grants determine their scope. These contribution
 rules apply only to new submissions and do not replace historical consent.
-See the [release checklist](docs/license-release-checklist.md) for scope and release plans.
+See the [release checklist](docs/release-checklist.md) for scope and release plans.
 
 ## 验证与维护
 
 请按改动范围运行测试和构建，参见 [README 构建说明](README.md#building-from-source--构建源码)。
-依赖升级、第三方源码或静态资源变更时，按[许可维护](docs/license-maintenance.md)
+依赖升级、第三方源码或静态资源变更时，按[许可维护](docs/third-party-maintenance.md)
 执行对应流程；前端声明集中在各自的 `public/NOTICE.txt`，署名或许可变化时更新，
 不另维护依赖版本清单或文件哈希。
 
 Run tests and builds appropriate to the change; see [building from source](README.md#building-from-source--构建源码).
-For dependency, copied-source or static-resource changes, follow [license maintenance](docs/license-maintenance.md).
+For dependency, copied-source or static-resource changes, follow [license maintenance](docs/third-party-maintenance.md).
 Frontend notices are centralized in each project's `public/NOTICE.txt`; update them when attribution or licenses
 change, without maintaining a separate dependency-version list or file hashes.

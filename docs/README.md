@@ -2,7 +2,7 @@
 
 本目录中维护者有权授权的原创文档和文档站点代码采用 [MIT](LICENSE)。
 其他作者的历史贡献按原有许可和权利人的明确授权范围处理。
-已登记的文档和站点 MIT 授权范围见[授权记录](license-consents.md)。
+已登记的文档和站点 MIT 授权范围见[授权记录](contributor-consents.md)。
 
 以下内容保留各自的许可：
 
@@ -18,7 +18,7 @@
   [本地 SVG](src/.vuepress/styles/icons/README.md)，保留 CC BY 4.0 许可、
   原始署名和固定来源，不加载远程 Iconfont 字体。
 - 文档文字使用系统字体回退。构建时移除主题内嵌的 Crimson 字体子集，
-  不向浏览器分发这份字体；处理方式见[许可维护](license-maintenance.md)。
+  不向浏览器分发这份字体；处理方式见[许可维护](third-party-maintenance.md)。
 
 文档站点输出附带 `LICENSE.txt`（MIT）、`Apache-2.0.txt` 和 `NOTICE.txt`。
 运行 `pnpm docs:build`，VuePress 会从 `public/` 原样复制这些材料，
@@ -29,4 +29,4 @@
 Vue Devtools 的原始署名及 MIT 条款也集中在其中。
 依赖或引用内容不会因为本目录的 MIT 声明而改变许可。
 
-完整操作见 [许可维护](license-maintenance.md)。
+完整操作见 [许可维护](third-party-maintenance.md)。

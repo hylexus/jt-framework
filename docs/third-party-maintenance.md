@@ -42,7 +42,7 @@ Unknown、多重许可及仅编译可见的条目需结合实际交付内容理�
 1078 模块内的 MPL 改编源码继续随自身 JAR 提供，不在补充目录重复复制。
 jump3r 的源码、原始说明和重建／替换工具位于补充目录的 `sources/jump3r/`；
 操作见 [jump3r 使用材料](../licenses/jump3r/README.md)，未确定事项集中见
-[核查记录](license-1078-review.md)。生成材料不改变其授权状态，也不代替发行核对。
+[核查记录](jump3r-review.md)。生成材料不改变其授权状态，也不代替发行核对。
 
 ## Dashboard 与文档站点
 
@@ -101,4 +101,4 @@ Checkstyle 改编配置保留原始署名、LGPL 声明和修改说明，实际�
 不因简化而视为已解决。
 
 日常验证沿用模块构建和前端构建，不另设许可打包校验任务。正式发行的授权范围以
-[贡献确认](license-consents.md)和[发行清单](license-release-checklist.md)为准。
+[贡献确认](contributor-consents.md)和[发行清单](release-checklist.md)为准。

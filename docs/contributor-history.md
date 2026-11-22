@@ -40,13 +40,13 @@
 Git 作者行；`jpg1024` 已于 2026-10-26 在
 [确认评论](https://github.com/hylexus/jt-framework/issues/102#issuecomment-6406866778)
 中明确对应这两个名字，并将截止提交前向本项目提交的全部历史原创贡献
-按 Apache-2.0 授权。原文、日期及范围见[授权记录](license-consents.md)。
+按 Apache-2.0 授权。原文、日期及范围见[授权记录](contributor-consents.md)。
 
 `MaxonCinker` 已于 2026-10-23 在
 [确认评论](https://github.com/hylexus/jt-framework/issues/102#issuecomment-6360152365)
 中明确对应历史作者名 `dujunliang`，并将截止提交前向本项目提交的全部
 历史原创贡献按 Apache-2.0 授权。其 5 条相关提交涉及 Java 8 适配、构建配置
-及相关回退；评论原文、日期和授权范围见[授权记录](license-consents.md)。
+及相关回退；评论原文、日期和授权范围见[授权记录](contributor-consents.md)。
 公开文档不列出作者邮箱。
 
 `Smile-Forever` 于 2026-10-09 分别在
@@ -57,7 +57,7 @@ Git 作者行；`jpg1024` 已于 2026-10-26 在
 `xbv` 另有历史
 [PR #3](https://github.com/hylexus/jt-framework/pull/3) 的账号关联；
 `zhangxiaobing0926` 的账号对应依据为本人声明。评论原文、时间和证据
-边界见 [授权记录](license-consents.md)。原有 Git 作者行及提交统计保留。
+边界见 [授权记录](contributor-consents.md)。原有 Git 作者行及提交统计保留。
 
 上述截止提交的历史中未发现其他作者的 `Co-authored-by` 署名；发现的 `Signed-off-by`
 均为 dependabot。本索引限于 Git 可追溯的记录；未署名贡献、第三方来源及
@@ -71,7 +71,7 @@ Git 作者行；`jpg1024` 已于 2026-10-26 在
 ### dujunliang（5 次提交）
 
 `MaxonCinker` 已明确确认以下历史作者名及 Apache-2.0 授权；
-评论原文与截止范围见[授权记录](license-consents.md)。
+评论原文与截止范围见[授权记录](contributor-consents.md)。
 
 | 作者名     | 提交                                                                                                  | 说明                                                   | 历史变更范围                                                                          |
 |------------|-------------------------------------------------------------------------------------------------------|--------------------------------------------------------|---------------------------------------------------------------------------------------|
@@ -112,7 +112,7 @@ Git 作者行；`jpg1024` 已于 2026-10-26 在
 ### eric / EricV / dferic（24 次提交）
 
 本人已按 MIT 确认补充评论所列文档/前端范围；评论原文、身份依据、
-日期和未覆盖范围见 [授权记录](license-consents.md)。
+日期和未覆盖范围见 [授权记录](contributor-consents.md)。
 这 24 次提交的全部改动未被统一认定为 MIT 或 Apache-2.0。
 
 | 作者名 | 提交                                                                                                  | 说明                                         | 历史变更范围                 |
@@ -175,6 +175,6 @@ Apache-2.0 授权。该处理依据实际改动内容，不以机器人身份推
 或其他明确许可的内容，应记录既有许可依据及适用范围；本表没有将其
 自动改为 Apache-2.0。第三方资源的来源也应由实际引入者协助说明。
 
-确认原文与链接登记在 [历史贡献授权确认记录](license-consents.md)。
+确认原文与链接登记在 [历史贡献授权确认记录](contributor-consents.md)。
 [公开确认 Issue #102](https://github.com/hylexus/jt-framework/issues/102)
 的表格展示代表性提交，本文件保存全部上述提交以供追溯。

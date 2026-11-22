@@ -240,13 +240,13 @@ Original documentation and site code use [MIT](docs/LICENSE); the Dashboard UI r
 Java documentation examples and original project JT artwork use Apache-2.0; see the
 [documentation license scope](docs/README.md). Other contributions retain their existing licenses and express grants.
 
-历史贡献的许可确认尚未完成。各项贡献按其原有许可及权利人的明确授权范围处理，本项目的许可证声明不扩大未确认贡献的授权范围，详见 [授权记录](docs/license-consents.md)。正式发行前应处理未覆盖的贡献，并确定新版本及最终许可范围；Maven POM 的许可名称与链接将在发行范围确认后配置。当前发行安排见 [许可发行清单](docs/license-release-checklist.md)。
+历史贡献的许可确认尚未完成。各项贡献按其原有许可及权利人的明确授权范围处理，本项目的许可证声明不扩大未确认贡献的授权范围，详见 [授权记录](docs/contributor-consents.md)。正式发行前应处理未覆盖的贡献，并确定新版本及最终许可范围；Maven POM 的许可名称与链接将在发行范围确认后配置。当前发行安排见 [许可发行清单](docs/release-checklist.md)。
 
 Permissions for historical contributions have not all been confirmed; project notices do not expand the rights granted
-for unconfirmed contributions. See the [consent records](docs/license-consents.md).
+for unconfirmed contributions. See the [consent records](docs/contributor-consents.md).
 Before a formal release, address contributions outside the confirmed grants and determine the new version
 and final license scope. Maven POM license names and URLs will be configured once that scope is confirmed;
-see the [release checklist](docs/license-release-checklist.md).
+see the [release checklist](docs/release-checklist.md).
 
 第三方依赖和改编源码保留各自许可。Symphonia 改编文件保留 MPL-2.0，Checkstyle 衍生构建配置保留 LGPL-2.1-or-later。后端复制和改编源码的来源、版权、共用 MIT 条款及 Sun 声明集中维护在 [NOTICE](NOTICE)。
 
@@ -254,11 +254,11 @@ Third-party dependencies and adapted sources retain their own licenses. The Symp
 MPL-2.0, and the Checkstyle-derived configuration retains LGPL-2.1-or-later. Source attributions,
 copyrights, shared MIT terms and Sun notices for copied and adapted backend code are consolidated in [NOTICE](NOTICE).
 
-1078 使用未修改的外部依赖 `de.sciss:jump3r:1.0.5`，上游 POM 声明 LGPL-2.1-or-later；其 FFT 文件头中的历史权利说明与该声明的适用关系尚未明确，原文和核查依据继续保存在 [1078 说明](docs/license-1078-review.md)。普通库不附带该外部库的源码或二进制；实际捆绑它的应用需提供适用声明、匹配源码及重建／替换材料，准备这些材料不代表未决事项已经解决。
+1078 使用未修改的外部依赖 `de.sciss:jump3r:1.0.5`，上游 POM 声明 LGPL-2.1-or-later；其 FFT 文件头中的历史权利说明与该声明的适用关系尚未明确，原文和核查依据继续保存在 [1078 说明](docs/jump3r-review.md)。普通库不附带该外部库的源码或二进制；实际捆绑它的应用需提供适用声明、匹配源码及重建／替换材料，准备这些材料不代表未决事项已经解决。
 
 The 1078 modules use the unmodified external dependency `de.sciss:jump3r:1.0.5`, whose upstream POM declares
 LGPL-2.1-or-later. The relationship between the historical rights statements in its FFT source header and
-that declaration remains unresolved; see the [1078 review](docs/license-1078-review.md).
+that declaration remains unresolved; see the [1078 review](docs/jump3r-review.md).
 Ordinary library JARs do not bundle jump3r binaries or sources. Applications bundling it need applicable notices, matching sources and rebuild/replacement
 materials; preparing these materials does not resolve the outstanding rights questions.
 
@@ -286,9 +286,9 @@ The listed modules neither depend on nor bundle jump3r.
   -Pjt-framework.backend.build.debug-module-fatjar.enabled=true
 ```
 
-任务为实际 Boot JAR 准备额外需要的源码包和发行声明，输出到 `build/reports/distribution-licenses/` 和同级 ZIP，核对后随应用交付。普通依赖的原始声明保留在嵌套 JAR 中。详情见 [后端分发说明](docs/license-maintenance.md#后端)。
+任务为实际 Boot JAR 准备额外需要的源码包和发行声明，输出到 `build/reports/distribution-licenses/` 和同级 ZIP，核对后随应用交付。普通依赖的原始声明保留在嵌套 JAR 中。详情见 [后端分发说明](docs/third-party-maintenance.md#后端)。
 
-Dashboard 和文档站点分别在各自的 `public/NOTICE.txt` 中集中保留第三方署名和适用条款，由 Vite／VuePress 复制到产物。依赖或静态资源的来源、版权或许可变化时更新对应声明，具体路径和构建命令见 [许可维护](docs/license-maintenance.md)。
+Dashboard 和文档站点分别在各自的 `public/NOTICE.txt` 中集中保留第三方署名和适用条款，由 Vite／VuePress 复制到产物。依赖或静态资源的来源、版权或许可变化时更新对应声明，具体路径和构建命令见 [许可维护](docs/third-party-maintenance.md)。
 
 日常维护以依赖及锁文件、原始声明和实际交付内容为准；历史调查可从 Git 历史追溯。
 

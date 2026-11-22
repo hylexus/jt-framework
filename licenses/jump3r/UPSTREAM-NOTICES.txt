@@ -32,8 +32,8 @@ The header permits redistribution and modification under LGPL version 2 or later
 帮助文字称 mpglib 解码部分按 GPL 提供，非 GPL 程序使用需取得 MPG123 项目的许可，与 MPGLib.java 的 LGPL 文件头不同。
 The help text states that mpglib decoding functions are under the GPL and require permission from the MPG123 project for use by non-GPL programs, differing from MPGLib.java's LGPL header.
 
-对照 LAME 3.98.4 的材料支持旧帮助文字未同步更新的解释，具体依据见仓库 docs/license-1078-review.md。
-Comparison with LAME 3.98.4 supports the interpretation that the old help text was not updated; see docs/license-1078-review.md in the repository for the evidence.
+对照 LAME 3.98.4 的材料支持旧帮助文字未同步更新的解释，具体依据见仓库 docs/jump3r-review.md。
+Comparison with LAME 3.98.4 supports the interpretation that the old help text was not updated; see docs/jump3r-review.md in the repository for the evidence.
 
 本导读及摘录不修改上游声明，也不授予额外权限；使用与分发安排见本目录 README.md。
 These notes and excerpts do not amend upstream statements or grant additional permissions; see README.md in this directory for use and distribution arrangements.

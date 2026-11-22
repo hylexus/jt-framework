@@ -4,12 +4,12 @@ Copyright the original author or authors.
 
 维护者有权授权的原创后端代码采用 Apache-2.0；其他贡献按其原有许可及明确授权范围处理。
 历史贡献的许可确认尚未完成，项目声明不扩大未确认贡献的授权范围。
-授权状态及发行安排见仓库 docs/license-consents.md 和 docs/license-release-checklist.md。
+授权状态及发行安排见仓库 docs/contributor-consents.md 和 docs/release-checklist.md。
 Original backend code that the maintainer has authority to license is provided
 under Apache-2.0; other contributions remain subject to their existing licenses
 and express grants. Permissions for historical contributions have not all been confirmed;
 these notices do not expand the rights granted for unconfirmed contributions.
-See docs/license-consents.md and docs/license-release-checklist.md in the repository.
+See docs/contributor-consents.md and docs/release-checklist.md in the repository.
 
 第三方内容保留各自的版权、许可和源文件声明。复制或改编源码的来源、原始声明与共用条款
 集中在本文件，MPL／LGPL 全文保留在仓库的 licenses/ 目录。前端产物自带其 LICENSE
@@ -20,9 +20,9 @@ Shared MPL/LGPL texts are in the repository's licenses/ directory.
 Frontend builds carry their own LICENSE and NOTICE alongside the static assets.
 
 完整应用的依赖许可和适用源码材料按实际捆绑内容提供；维护方式见
-仓库 docs/license-maintenance.md。本声明不修改任何许可条款。
+仓库 docs/third-party-maintenance.md。本声明不修改任何许可条款。
 Applications provide dependency notices and applicable source materials according
-to what they bundle; see docs/license-maintenance.md in the repository.
+to what they bundle; see docs/third-party-maintenance.md in the repository.
 These notices do not modify any license terms.
 
 复制和改编的后端源码
@@ -173,7 +173,7 @@ External MP3 dependency: de.sciss:jump3r:1.0.5
 实际捆绑此库的 Boot 应用可用 prepareDistributionLicenses 准备声明、匹配源码和重建／替换材料。
 The upstream POM declares LGPL-2.1-or-later. FFT.java retains comments concerning
 GPL origins and other historical rights matters; their relationship to that
-declaration is unresolved. See repository docs/license-1078-review.md and
+declaration is unresolved. See repository docs/jump3r-review.md and
 licenses/jump3r/UPSTREAM-NOTICES.txt. No relicensing is asserted here.
 Applications shipping it need applicable notices, matching sources and
 rebuild/replacement materials. prepareDistributionLicenses prepares a separate

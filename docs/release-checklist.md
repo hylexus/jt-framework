@@ -7,7 +7,7 @@
 维护者有权授权的原创内容按项目声明提供；其他贡献按原有许可和权利人的
 明确授权范围处理；本项目的许可证声明不扩大未确认贡献的授权范围。
 正式发行前应处理未覆盖的贡献，并确定可适用的版本及范围，具体记录见
-[历史贡献授权记录](license-consents.md)。Maven POM 的许可名称与链接
+[历史贡献授权记录](contributor-consents.md)。Maven POM 的许可名称与链接
 目前在仓库默认配置中留空，将在发行范围确认后配置。
 
 ## 许可范围
@@ -33,7 +33,7 @@ MIT 改编代码及 Sun G.7xx 保留原始声明。
 | 文档／前端历史贡献    | 已登记 3 组作者记录、2 个账号的指定 MIT 范围确认                                                                                             | 保留原文和链接，新增回复只更新实际覆盖范围；MIT 与 Apache 授权分别登记     |
 | 正式发行确认          | 版本号和最终许可范围尚未确定                                                                                                                 | 授权明确后确定新版本及适用范围，检查最终构件                               |
 
-授权状态以[确认记录](license-consents.md)中的原始评论为准。
+授权状态以[确认记录](contributor-consents.md)中的原始评论为准。
 Dashboard 的 [NOTICE](../dashboard/jt-dashboard-server-ui-vue3/public/NOTICE.txt)
 记录了相关前端组件的上游 MIT 声明、出处及现有署名情况。
 
@@ -41,7 +41,7 @@ Dashboard 的 [NOTICE](../dashboard/jt-dashboard-server-ui-vue3/public/NOTICE.tx
 声明许可为 LGPL-2.1-or-later，项目已据此准备分发材料。该版本中的
 `FFT.java` 保留了涉及 GPL 来源及其他历史权利事项的文件头说明；现有
 核查材料尚未明确该历史说明与上游 LGPL 声明对该文件的具体适用关系。
-原始声明及核查依据见[1078 说明](license-1078-review.md)。发行包含库
+原始声明及核查依据见[1078 说明](jump3r-review.md)。发行包含库
 源码或二进制的产物前，应针对精确版本确认许可依据。
 普通库不再附带 jump3r 源码；实际捆绑库的应用通过独立配套材料交付源码和相关声明。
 已准备的许可、源码及重建／替换材料和已完成的替换测试，不代表 FFT
@@ -83,9 +83,9 @@ CC BY 4.0 条款和固定来源已核对。主题内嵌 Crimson 字体已移除�
 声明、依赖或构建变化后，应检查受影响范围；正式发行前检查最终版本，
 包括配置后的 POM 许可字段及构件内的声明材料。
 
-- [依赖与许可维护](license-maintenance.md)：日常变更和声明更新方式。
-- [历史贡献授权记录](license-consents.md)：状态、原始评论及范围。
-- [历史作者索引](license-history-contributors.md)：截止提交的作者和相关提交。
+- [依赖与许可维护](third-party-maintenance.md)：日常变更和声明更新方式。
+- [历史贡献授权记录](contributor-consents.md)：状态、原始评论及范围。
+- [历史作者索引](contributor-history.md)：截止提交的作者和相关提交。
 - [项目 NOTICE](../NOTICE)：集中维护的源码来源及适用许可。
-- [1078 说明](license-1078-review.md)：jump3r 当前安排及历史差异依据。
+- [1078 说明](jump3r-review.md)：jump3r 当前安排及历史差异依据。
 - [下一版本说明](src/v2/release-notes/latest.md)：待发布版本的许可范围和兼容变化。

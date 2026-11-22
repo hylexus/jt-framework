@@ -2,10 +2,10 @@ jt-framework Dashboard UI
 https://github.com/hylexus/jt-framework/tree/master/dashboard/jt-dashboard-server-ui-vue3
 
 维护者有权授权的原创 UI 代码采用 MIT；其他贡献按其原有许可及明确授权范围处理，完整条款见 LICENSE.txt。
-Dashboard UI 历史贡献的 MIT 授权范围见仓库 docs/license-consents.md。
+Dashboard UI 历史贡献的 MIT 授权范围见仓库 docs/contributor-consents.md。
 Original UI code that the maintainer has authority to license is provided under MIT;
 other contributions remain subject to their existing licenses and express grants. See LICENSE.txt.
-See docs/license-consents.md in the repository for the scope of MIT grants for historical UI contributions.
+See docs/contributor-consents.md in the repository for the scope of MIT grants for historical UI contributions.
 
 项目共用 favicon 保留 Apache-2.0，来源说明见仓库 assets/brand/README.md。
 The shared project favicon retains Apache-2.0; see assets/brand/README.md in the repository.

@@ -3,7 +3,7 @@
 MP3 编码使用未修改的外部依赖 `de.sciss:jump3r:1.0.5`，上游 POM 声明
 LGPL-2.1-or-later；项目的 Apache-2.0 许可不适用于该依赖。FFT 文件的
 历史权利说明尚未明确，固定依据和状态集中见仓库的
-[核查记录](https://github.com/hylexus/jt-framework/blob/master/docs/license-1078-review.md)，
+[核查记录](https://github.com/hylexus/jt-framework/blob/master/docs/jump3r-review.md)，
 原文见 [UPSTREAM-NOTICES.txt](UPSTREAM-NOTICES.txt)。
 
 普通库由 Gradle 解析依赖，不附带 jump3r 二进制或源码。实际捆绑它的
@@ -11,19 +11,19 @@ Boot 应用通过可选 `prepareDistributionLicenses` 任务获取匹配版本�
 Maven sources JAR，与本目录的说明和工具一起放入
 `build/reports/distribution-licenses/sources/jump3r/`；LGPL 全文位于配套目录的
 `licenses/LGPL-2.1.txt`。目录及同级 ZIP 核对后随应用交付，任务用法见仓库
-[许可维护](https://github.com/hylexus/jt-framework/blob/master/docs/license-maintenance.md#后端)。
+[许可维护](https://github.com/hylexus/jt-framework/blob/master/docs/third-party-maintenance.md#后端)。
 
 MP3 encoding uses the unmodified external dependency `de.sciss:jump3r:1.0.5`, whose upstream POM
 declares LGPL-2.1-or-later. The project's Apache-2.0 license does not apply to it. The applicability
 of the FFT header's historical rights statements remains unresolved; see the repository's
-[review record](https://github.com/hylexus/jt-framework/blob/master/docs/license-1078-review.md)
+[review record](https://github.com/hylexus/jt-framework/blob/master/docs/jump3r-review.md)
 and [original upstream statements](UPSTREAM-NOTICES.txt).
 
 Ordinary libraries resolve jump3r through Gradle and do not bundle its binaries or sources.
 For Boot applications bundling it, the optional `prepareDistributionLicenses` task places the matching
 Maven sources JAR, these instructions and tools in `build/reports/distribution-licenses/sources/jump3r/`.
 The companion bundle includes `licenses/LGPL-2.1.txt`. Review and distribute the directory or ZIP alongside
-the application; see [license maintenance](https://github.com/hylexus/jt-framework/blob/master/docs/license-maintenance.md#后端).
+the application; see [license maintenance](https://github.com/hylexus/jt-framework/blob/master/docs/third-party-maintenance.md#后端).
 
 ## 从源码重新构建 / Rebuild from source
 

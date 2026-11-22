@@ -1,8 +1,8 @@
 jt-framework documentation
 https://github.com/hylexus/jt-framework/tree/master/docs
 
-历史贡献按其原有许可及权利人的明确授权范围处理；本目录的许可证声明不扩大未确认贡献的授权范围。授权状态及范围见仓库 docs/license-consents.md。
-Historical contributions remain subject to their existing licenses and the scope expressly granted by their rights holders. This directory's license notices do not expand the rights granted for unconfirmed contributions. See docs/license-consents.md in the repository for their status and scope.
+历史贡献按其原有许可及权利人的明确授权范围处理；本目录的许可证声明不扩大未确认贡献的授权范围。授权状态及范围见仓库 docs/contributor-consents.md。
+Historical contributions remain subject to their existing licenses and the scope expressly granted by their rights holders. This directory's license notices do not expand the rights granted for unconfirmed contributions. See docs/contributor-consents.md in the repository for their status and scope.
 
 维护者有权授权的原创文档和站点代码采用 MIT，其他贡献者的内容按其实际授权范围处理；完整条款见 LICENSE.txt。
 Original documentation and site code that the maintainer has authority to license are provided under MIT; other contributors' work follows the scope of their actual grants. See LICENSE.txt for the full terms.
